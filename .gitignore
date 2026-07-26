@@ -1,3 +1,5 @@
-.DS_Store
-Thumbs.db
-*.log
+-e 
+# Backend (also see backend/.gitignore for backend-specific rules)
+backend/.env
+__pycache__/
+*.pyc
